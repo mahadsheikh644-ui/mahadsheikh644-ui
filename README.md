@@ -2,8 +2,6 @@
 
 I'm a Python developer. I build backends, AI tools, dashboards and automation for businesses.
 
-**[See my portfolio](https://mahadsheikh644-ui.github.io)**
-
 ## Projects
 
 | Project | What it does | Built with |
@@ -14,6 +12,7 @@ I'm a Python developer. I build backends, AI tools, dashboards and automation fo
 | [PriceWatch](https://github.com/mahadsheikh644-ui/pricewatch) | Tracks competitors' prices and sends alerts | Celery, Redis, FastAPI |
 | [InsightBoard](https://github.com/mahadsheikh644-ui/insightboard) | Sales dashboard and forecast from a CSV or Excel file | Pandas, Plotly, Streamlit |
 | [ShopStack + ShipIt](https://github.com/mahadsheikh644-ui/shopstack) | Shop backend with automated deployment and monitoring | FastAPI, PostgreSQL, Docker, Terraform, Grafana |
+| [Rate limiter](https://github.com/mahadsheikh644-ui/ratelimiter) | One request limit shared by every copy of an API | Redis, Lua, FastAPI |
 
 Each one has tests, a Docker setup and a README that explains the design choices.
 
