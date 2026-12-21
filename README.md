@@ -2,6 +2,8 @@
 
 I'm a Python developer. I build backends, AI tools, dashboards and automation for businesses.
 
+**[See my portfolio](https://mahadsheikh644-ui.github.io)**
+
 ## Projects
 
 | Project | What it does | Built with |
