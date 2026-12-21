@@ -39,6 +39,6 @@ time. I'm also learning Linux administration.
 - **[PriceWatch](https://github.com/mahadsheikh644-ui/pricewatch)**: watches competitors' prices and sends an alert when one drops
 - **[Linux notes](https://github.com/mahadsheikh644-ui/linux-notes)**: my lessons and labs on storage, services and backups
 
-Every project has tests that run on each push, and setup steps so you can try it yourself.
+The Python projects all have tests that run on each push, and setup steps so you can try them yourself.
 
 Got a question or a boring task you'd like automated? My email is on [the portfolio](https://mahadsheikh644-ui.github.io/#contact).
